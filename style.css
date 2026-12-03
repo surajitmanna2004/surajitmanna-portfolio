@@ -1563,3 +1563,42 @@ footer p {
 
 
 }
+/* FIX PROFILE PHOTO SIZE AND ALIGNMENT */
+
+.hero-layout {
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.hero-image {
+    width: 260px !important;
+    flex-shrink: 0;
+}
+
+.hero-image img {
+    display: block;
+    width: 260px !important;
+    height: 260px !important;
+    max-width: none !important;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+    .hero-layout {
+        flex-direction: column;
+    }
+
+    .hero-image {
+        width: 210px !important;
+    }
+
+    .hero-image img {
+        width: 210px !important;
+        height: 210px !important;
+    }
+}
