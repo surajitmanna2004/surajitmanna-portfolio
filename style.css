@@ -1602,3 +1602,149 @@ footer p {
         height: 210px !important;
     }
 }
+
+
+
+/* =====================================
+   DARK MODE FIX
+===================================== */
+
+body.dark-mode .hero {
+    background: linear-gradient(135deg, #111827, #1e293b);
+}
+
+body.dark-mode .hero h2,
+body.dark-mode .workflow-card h3 {
+    color: #f9fafb;
+}
+
+body.dark-mode .hero-greeting,
+body.dark-mode .hero-content > p:not(.hero-greeting) {
+    color: #cbd5e1;
+}
+
+body.dark-mode #about,
+body.dark-mode #skills,
+body.dark-mode #workflow {
+    background: #111827;
+}
+
+body.dark-mode .about-content,
+body.dark-mode .experience-card,
+body.dark-mode .skill-card,
+body.dark-mode .workflow-card,
+body.dark-mode .project-card {
+    background: #1e293b;
+    color: #f9fafb;
+}
+
+body.dark-mode .about-content p,
+body.dark-mode .experience-card p,
+body.dark-mode .skill-card p,
+body.dark-mode .workflow-card p,
+body.dark-mode .project-card p {
+    color: #cbd5e1;
+}
+
+body.dark-mode .experience-card h3,
+body.dark-mode .project-card h3,
+body.dark-mode .project-tools {
+    color: #f9fafb;
+}
+
+body.dark-mode #projects,
+body.dark-mode #experience {
+    background: #172033;
+}
+/* EDUCATION SECTION - DARK MODE FIX */
+
+body.dark-mode #education {
+    background: #111827 !important;
+    color: #f9fafb;
+}
+
+body.dark-mode #education h2,
+body.dark-mode #education h3,
+body.dark-mode #education p,
+body.dark-mode #education span {
+    color: #f9fafb;
+}
+
+body.dark-mode #education .education-card,
+body.dark-mode #education .education-item,
+body.dark-mode #education .education-container > div {
+    background: #1e293b !important;
+    color: #f9fafb;
+    box-shadow: var(--shadow);
+}
+
+body.dark-mode #education .education-card p,
+body.dark-mode #education .education-item p {
+    color: hsl(213, 27%, 84%);
+}
+/* =====================================
+   CERTIFICATIONS - DARK MODE
+===================================== */
+
+body.dark-mode #certifications {
+    background: #111827 !important;
+}
+
+body.dark-mode .certification-card {
+    background: #1e293b !important;
+}
+
+body.dark-mode .certification-card h3 {
+    color: #f9fafb;
+}
+
+body.dark-mode .certification-card p {
+    color: #cbd5e1;
+}
+
+body.dark-mode .certification-card p:first-of-type {
+    color: var(--primary);
+}
+
+
+/* =====================================
+   ACHIEVEMENTS - DARK MODE
+===================================== */
+
+body.dark-mode #achievements {
+    background: #172033 !important;
+}
+
+body.dark-mode .achievement-card {
+    background: #1e293b !important;
+}
+
+body.dark-mode .achievement-card h3 {
+    color: var(--primary);
+}
+
+body.dark-mode .achievement-card p {
+    color: #cbd5e1;
+}
+
+
+/* =====================================
+   CONTACT - DARK MODE
+===================================== */
+
+body.dark-mode #contact {
+    background: #111827 !important;
+}
+
+body.dark-mode .contact-container > p {
+    color: #cbd5e1;
+}
+
+body.dark-mode .contact-links a {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+body.dark-mode .contact-links a:hover {
+    background: var(--primary-dark);
+}
